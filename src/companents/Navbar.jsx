@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { NavLink } from "react-router-dom";
 
 function Navbar() {
   const [open, setOpen] = useState(false);
@@ -29,9 +30,15 @@ function Navbar() {
           z-50
         `}
       >
-        <li className="text-black text-[20px] font-medium">Works</li>
-        <li className="text-black text-[20px] font-medium">Blog</li>
-        <li className="text-black text-[20px] font-medium">Contact</li>
+        <li className="text-black text-[20px] font-medium hover:text-[#FF6464] cursor-pointer active:text-blue-900">
+          <NavLink to={"/"}>Works</NavLink>
+        </li>
+        <li className="text-black text-[20px] font-medium hover:text-[#FF6464] cursor-pointer active:text-blue-900">
+          <NavLink to={"/blog"}>Blog</NavLink>
+        </li>
+        <li className="text-black text-[20px] font-medium hover:text-[#FF6464] cursor-pointer active:text-blue-900">
+          <NavLink to={"/contact"}>Contact</NavLink>
+        </li>
       </ul>
     </div>
   );

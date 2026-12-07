@@ -3,8 +3,6 @@ import Navbar from "../companents/Navbar";
 function Header() {
   return (
     <div className="w-full min-h-screen bg-[#FFFFFF] md:h-screen">
-      <Navbar />
-
       <div className="w-full min-h-[90vh] flex flex-col-reverse md:flex-row">
         {/* Text qismi */}
         <div className="w-full md:w-[60%] flex flex-col px-5 md:px-30 items-center md:items-start gap-5 justify-center text-center md:text-left py-8 md:py-0">

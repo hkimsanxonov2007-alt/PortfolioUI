@@ -1,4 +1,6 @@
+import Content from "./companents/Content";
 import Footer from "./companents/Footer";
+import Navbar from "./companents/Navbar";
 import Header from "./pages/Header";
 import Main from "./pages/Main";
 import Main2 from "./pages/Main2";
@@ -6,9 +8,11 @@ import Main2 from "./pages/Main2";
 function App() {
   return (
     <div>
-      <Header />
+      <Navbar />
+      <Content />
+      {/* <Header />
       <Main />
-      <Main2 />
+      <Main2 /> */}
       <Footer />
     </div>
   );
